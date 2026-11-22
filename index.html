@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Each Year Defined — Cultural Archaeology</title>
+  <meta name="description" content="An index of the years that shaped us. Excavate a year and recover what defined it, what it meant, and what it set in motion.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400..700&family=IBM+Plex+Mono:wght@400;500;600&family=Spectral:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+  <div class="registration" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+
+  <header class="masthead">
+    <div class="mark" aria-label="Each Year Defined">
+      <span class="mark-top">EACH YEAR</span>
+      <span class="mark-bot">DEFINED<span class="mark-dot">.</span></span>
+    </div>
+    <div class="mast-meta">
+      CULTURAL ARCHAEOLOGY<br>
+      AN INDEX OF WHAT SHAPED US
+    </div>
+    <div class="mast-actions">
+      <span class="mono mast-edition">VOL. IX &nbsp;/&nbsp; 1903—2020</span>
+      <button class="mono linkbtn" id="methodBtn" type="button">METHOD <span aria-hidden="true">↗</span></button>
+    </div>
+  </header>
+
+  <main class="ledger">
+    <aside class="rail" aria-label="Site index">
+      <div class="rail-head">
+        <span>SITE INDEX</span>
+        <span id="siteRange">1903—2020</span>
+      </div>
+      <div class="site-list" id="siteList" role="list"></div>
+
+      <div class="domain-block">
+        <div class="rail-head">
+          <span>DOMAINS</span>
+          <button class="mono linkbtn tiny" id="clearFilters" type="button">ALL</button>
+        </div>
+        <div class="domain-filters" id="domainFilters"></div>
+      </div>
+    </aside>
+
+    <section class="work" id="work" aria-live="polite">
+      <div class="excavation-head">
+        <div class="eyebrow mono">EXCAVATION &nbsp;/&nbsp; SITE <span id="siteNo">—</span></div>
+        <h1 class="year-display" id="yearDisplay">0000</h1>
+        <div class="seal" id="seal">—</div>
+        <h2 class="thesis" id="thesis"></h2>
+        <p class="field-note" id="fieldNote"></p>
+        <div class="head-rule"></div>
+        <div class="head-meta mono" id="headMeta"></div>
+      </div>
+
+      <div class="strata-head mono">
+        <span>STRATA &nbsp;/&nbsp; FINDS RECOVERED</span>
+        <span id="findCount">—</span>
+      </div>
+      <div class="strata" id="strata"></div>
+    </section>
+
+    <aside class="state" aria-label="Excavation ledger">
+      <div class="state-top mono">EXCAVATION LEDGER<br>VOL. IX</div>
+
+      <div class="stamp" id="stamp" aria-hidden="true">
+        <div class="stamp-inner mono">SITE</div>
+        <div class="stamp-year" id="stampYear">0000</div>
+        <div class="stamp-inner mono">EXCAVATED</div>
+      </div>
+
+      <div class="stats" id="stats"></div>
+
+      <div class="distribution">
+        <div class="dist-title mono">DISTRIBUTION</div>
+        <div id="dist"></div>
+      </div>
+
+      <div class="legend mono">
+        <span><b class="glyph">∴</b> THEN</span>
+        <span><b class="glyph">↗</b> AFTER</span>
+      </div>
+    </aside>
+  </main>
+
+  <footer class="footer mono">
+    <span>EACH YEAR DEFINED &nbsp;—&nbsp; AN ARCHAEOLOGY OF THE RECENT PAST</span>
+    <span id="footerCount">—</span>
+  </footer>
+
+  <dialog id="methodDialog" class="method">
+    <button class="method-close mono" id="methodClose" type="button" aria-label="Close">CLOSE ✕</button>
+    <div class="eyebrow mono">ON METHOD</div>
+    <h2 class="method-title">Culture runs on what has been done</h2>
+    <p>Each year is treated as a dig site. The finds recovered from it — an event, an idea, a song, a machine — are the strata of a single twelve-month deposition.</p>
+    <p>Every find carries two readings. <b>THEN</b> is what it meant to the people living through it. <b>AFTER</b> is what it set in motion: the deposit it made into the culture that followed. The second is the point. The past is not a record of what happened; it is the store of what became possible because of it.</p>
+    <p>Choose a site from the index. Filter the domains to dig narrower. The arrow keys move between years.</p>
+    <div class="method-rule"></div>
+    <div class="method-foot mono">TEN SITES &nbsp;/&nbsp; SIXTY FINDS &nbsp;/&nbsp; 1903—2020</div>
+  </dialog>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
