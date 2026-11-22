@@ -1,0 +1,446 @@
+[
+  {
+    "year": 2000,
+    "seal": "HANGING CHAD",
+    "title": "The year the future was decided by 537 votes",
+    "note": "A new century arrived without ceremony and left with a recount. A console, a genome draft, and a cold album redrew entertainment, science, and sound. In orbit, a small crew began a stay that has never ended. And in Florida, a handful of ballots decided who would lead the country for eight years.",
+    "finds": [
+      {
+        "id": "F-2000-01",
+        "domain": "EVENT",
+        "title": "The election that hung on Florida",
+        "when": "7 November 2000",
+        "where": "United States",
+        "body": "George W. Bush won the Electoral College 271 to 266 while Al Gore took the popular vote by 543,895 ballots. Florida's margin was 537 votes. Five weeks of recounts and legal fights ended when the Supreme Court stopped the count in Bush v. Gore.",
+        "why": "A president chosen by the courts, not the voters",
+        "after": "Recount wars, voting-machine reform, and two terms of war",
+        "source": "https://en.wikipedia.org/wiki/2000_United_States_presidential_election"
+      },
+      {
+        "id": "F-2000-02",
+        "domain": "MACHINE",
+        "title": "PlayStation 2",
+        "when": "4 March 2000",
+        "where": "Japan",
+        "body": "Sony launched the console in Japan at 39,800 yen and sold a million units in its first weekend. It went on to move more than 160 million worldwide, becoming the best-selling game machine ever and pulling gaming into the living-room mainstream.",
+        "why": "A console became a cultural appliance",
+        "after": "DVD playback, online play, and gaming as a default pastime",
+        "source": "https://en.wikipedia.org/wiki/PlayStation_2"
+      },
+      {
+        "id": "F-2000-03",
+        "domain": "IDEA",
+        "title": "The human genome, in draft",
+        "when": "26 June 2000",
+        "where": "Washington / London",
+        "body": "President Bill Clinton and Prime Minister Tony Blair jointly announced a working draft of the human genome, the sequence of roughly three billion DNA letters. The public announcement turned a laboratory milestone into a front-page story about the book of life.",
+        "why": "Biology gained a reference sequence",
+        "after": "Personalized medicine, gene tests, and a new industry in reading DNA",
+        "source": "https://en.wikipedia.org/wiki/Human_Genome_Project"
+      },
+      {
+        "id": "F-2000-04",
+        "domain": "SOUND",
+        "title": "Kid A",
+        "when": "2 October 2000",
+        "where": "Oxford, England",
+        "body": "Radiohead abandoned the guitar rock that made them famous for a cold, electronic record built from loops, ondes Martenot, and fragmented vocals. Fans were divided; critics were converted. The album made art-rock strange again at the moment it was most expected to play safe.",
+        "why": "A rock band jumped into the unknown",
+        "after": "The electronic turn in indie music, and Radiohead as free agents",
+        "source": "https://en.wikipedia.org/wiki/Kid_A"
+      },
+      {
+        "id": "F-2000-05",
+        "domain": "SCREEN",
+        "title": "In the Mood for Love",
+        "when": "2000",
+        "where": "Hong Kong / France",
+        "body": "Wong Kar-wai's film follows two neighbors who discover their spouses are having an affair, then fall into a love of their own that never quite happens. Slow motion, saturated color, and corridors turned longing into a visual language.",
+        "why": "Restraint became the most romantic gesture",
+        "after": "A touchstone for visual style and the international art-house circuit",
+        "source": "https://en.wikipedia.org/wiki/In_the_Mood_for_Love"
+      },
+      {
+        "id": "F-2000-06",
+        "domain": "LIFE",
+        "title": "Expedition 1",
+        "when": "2 November 2000",
+        "where": "International Space Station",
+        "body": "William Shepherd, Yuri Gidzenko, and Sergei Krikalev became the first long-duration crew aboard the station, staying 136 days until March 2001. Their arrival began an unbroken human presence in space that has continued every day since.",
+        "why": "Humans moved to permanent residence off Earth",
+        "after": "A continuously crewed outpost, and a base for everything after",
+        "source": "https://en.wikipedia.org/wiki/Expedition_1"
+      }
+    ]
+  },
+  {
+    "year": 2001,
+    "seal": "GROUND ZERO",
+    "title": "The year the century turned inward",
+    "note": "The attacks in September reset the decade's priorities and sent two wars into motion. Elsewhere, an encyclopedia started, a music player shrank to pocket size, and a hobbit walked onto a screen. In Britain, a virus moved through livestock. The year's fault line ran through lower Manhattan.",
+    "finds": [
+      {
+        "id": "F-2001-01",
+        "domain": "EVENT",
+        "title": "September 11",
+        "when": "11 September 2001",
+        "where": "New York / Washington / Pennsylvania",
+        "body": "Nineteen al-Qaeda hijackers seized four airliners. Two struck the World Trade Center, one hit the Pentagon, and one crashed in Pennsylvania after passengers fought back. Nearly 3,000 people died in the deadliest terrorist attack in history.",
+        "why": "The decade's axis shifted in a morning",
+        "after": "The war on terror, the Patriot Act, and a generation defined by security",
+        "source": "https://en.wikipedia.org/wiki/September_11_attacks"
+      },
+      {
+        "id": "F-2001-02",
+        "domain": "IDEA",
+        "title": "Wikipedia",
+        "when": "15 January 2001",
+        "where": "Online",
+        "body": "Two days after the domain was registered, Jimmy Wales and Larry Sanger's encyclopedia went live. Anyone could edit. The idea that a reference work could be written by its readers seemed absurd until it wasn't, and it quietly ate the encyclopedia business.",
+        "why": "Knowledge became a collaborative draft",
+        "after": "The default first stop for answers, and the death of the printed set",
+        "source": "https://en.wikipedia.org/wiki/History_of_Wikipedia"
+      },
+      {
+        "id": "F-2001-03",
+        "domain": "MACHINE",
+        "title": "The iPod",
+        "when": "10 November 2001",
+        "where": "Cupertino, California",
+        "body": "Apple released a white earbud-and-player package holding a thousand songs. It was not the first MP3 player, but it made carrying a music library feel inevitable. Within a few years the name meant portable music the way Xerox once meant copying.",
+        "why": "Music became a thing you carried",
+        "after": "The iTunes ecosystem, the phone in your pocket, and the end of the CD",
+        "source": "https://en.wikipedia.org/wiki/IPod"
+      },
+      {
+        "id": "F-2001-04",
+        "domain": "SCREEN",
+        "title": "The Fellowship of the Ring",
+        "when": "2001",
+        "where": "New Zealand",
+        "body": "Peter Jackson opened his trilogy with a Tolkien adaptation shot in New Zealand, mixing practical effects, sweeping landscapes, and an ensemble cast. It proved a fantasy epic could be both commercially enormous and taken seriously as filmmaking.",
+        "why": "Fantasy grew up on the big screen",
+        "after": "A three-film event, an Oscar sweep, and a template for the franchise",
+        "source": "https://en.wikipedia.org/wiki/The_Lord_of_the_Rings:_The_Fellowship_of_the_Ring"
+      },
+      {
+        "id": "F-2001-05",
+        "domain": "SOUND",
+        "title": "The Blueprint",
+        "when": "11 September 2001",
+        "where": "New York",
+        "body": "Jay-Z released his sixth album on the day the towers fell, its soul-sampling beats built by Kanye West, Just Blaze, and Bink. A record about hustling arrived against a backdrop of national grief and became a hip-hop landmark.",
+        "why": "Hip-hop hardened its classical canon",
+        "after": "Kanye's production career, and an album endlessly sampled and argued over",
+        "source": "https://en.wikipedia.org/wiki/The_Blueprint"
+      },
+      {
+        "id": "F-2001-06",
+        "domain": "LIFE",
+        "title": "Foot-and-mouth crisis",
+        "when": "2001",
+        "where": "United Kingdom",
+        "body": "An outbreak of foot-and-mouth disease swept British farms. Roughly 2,000 cases were confirmed and more than six million cattle and sheep were slaughtered; Cumbria alone saw 893. The countryside closed, and farming's old rhythms broke.",
+        "why": "A disease emptied the countryside",
+        "after": "Farm policy rewritten, and a lasting suspicion of intensive agriculture",
+        "source": "https://en.wikipedia.org/wiki/2001_United_Kingdom_foot-and-mouth_crisis"
+      }
+    ]
+  },
+  {
+    "year": 2002,
+    "seal": "NEW MONEY",
+    "title": "The year the world got a new currency and a new commons",
+    "note": "Cash changed hands in twelve countries as the euro replaced a dozen currencies. A cleaning robot entered the home and a web of film heroes entered the multiplex. Meanwhile a virus nobody had named began moving through China, and a new kind of copyright asked what sharing could mean.",
+    "finds": [
+      {
+        "id": "F-2002-01",
+        "domain": "EVENT",
+        "title": "Euro notes and coins",
+        "when": "1 January 2002",
+        "where": "Twelve European countries",
+        "body": "Physical euro banknotes and coins entered circulation, replacing the Deutsche mark, franc, lira, and nine others. By March the old currencies had ceased to be legal tender. A single market now had a single pile of cash in every till.",
+        "why": "A continent woke up with one currency",
+        "after": "The euro as a global reserve, and a permanent argument over debt",
+        "source": "https://en.wikipedia.org/wiki/Euro"
+      },
+      {
+        "id": "F-2002-02",
+        "domain": "IDEA",
+        "title": "Creative Commons",
+        "when": "December 2002",
+        "where": "Online / Stanford",
+        "body": "The first Creative Commons licenses were released, giving creators a simple way to grant permission instead of reserving every right. Copying, remixing, and sharing could now be the default rather than the lawsuit. Open culture got its paperwork.",
+        "why": "Sharing became a legal option, not a crime",
+        "after": "Open textbooks, Wikipedia's license, and the remix as a norm",
+        "source": "https://en.wikipedia.org/wiki/Creative_Commons"
+      },
+      {
+        "id": "F-2002-03",
+        "domain": "MACHINE",
+        "title": "Roomba",
+        "when": "September 2002",
+        "where": "Bedford, Massachusetts",
+        "body": "iRobot shipped a disc-shaped vacuum that found its way around a room on its own. It bumped into things, got stuck, and still sold. The first consumer robot to reach ordinary homes made automation feel less like science fiction and more like an appliance.",
+        "why": "A robot moved into the hallway",
+        "after": "The robot vacuum category, and the first hum of machines at home",
+        "source": "https://en.wikipedia.org/wiki/Roomba"
+      },
+      {
+        "id": "F-2002-04",
+        "domain": "SCREEN",
+        "title": "Spider-Man",
+        "when": "2002",
+        "where": "United States",
+        "body": "Sam Raimi's film put Tobey Maguire in the mask and brought Marvel's web-slinger to life with a mix of earnest romance and upright heroism. Its opening weekend set records. The superhero movie stopped being a gamble and became the industry's center of gravity.",
+        "why": "Comic books became the biggest story in town",
+        "after": "The Marvel machine, and a decade built around franchises",
+        "source": "https://en.wikipedia.org/wiki/Spider-Man_(2002_film)"
+      },
+      {
+        "id": "F-2002-05",
+        "domain": "SOUND",
+        "title": "The Eminem Show",
+        "when": "26 May 2002",
+        "where": "Detroit, Michigan",
+        "body": "Eminem's fourth studio album mixed autobiography, industry ridicule, and arena-ready hooks. It topped charts around the world and became one of the year's best sellers, turning a feud with critics into a commercial weapon.",
+        "why": "Rap's most controversial star became its biggest",
+        "after": "A blueprint for grievance as marketing, and global hip-hop dominance",
+        "source": "https://en.wikipedia.org/wiki/The_Eminem_Show"
+      },
+      {
+        "id": "F-2002-06",
+        "domain": "LIFE",
+        "title": "SARS emerges",
+        "when": "November 2002",
+        "where": "Guangdong, China",
+        "body": "The first known cases of a severe respiratory illness appeared in southern China. The virus, later named SARS-CoV-1, spread through close contact and traveled with infected patients across borders, triggering a global alarm before it was contained.",
+        "why": "A new virus put the world on notice",
+        "after": "Global health surveillance, and a rehearsal for the next pandemic",
+        "source": "https://en.wikipedia.org/wiki/SARS"
+      }
+    ]
+  },
+  {
+    "year": 2003,
+    "seal": "SHOCK AND AWE",
+    "title": "The year the world went to war and the planet went digital",
+    "note": "Coalition forces entered Iraq in March, and the major fighting lasted barely a month. At home, a legal ruling rewrote marriage, a novel sent readers hunting for codes, and a new store began selling songs one at a time. The century's arguments over war, faith, and identity all arrived in the same twelve months.",
+    "finds": [
+      {
+        "id": "F-2003-01",
+        "domain": "EVENT",
+        "title": "Invasion of Iraq",
+        "when": "20 March 2003",
+        "where": "Iraq",
+        "body": "A US-led coalition invaded, citing weapons of mass destruction that were never found. Major combat ended in 26 days and Saddam Hussein's regime fell, but the occupation that followed ran for years and reshaped the region.",
+        "why": "A war sold on evidence that did not exist",
+        "after": "A fractured Middle East, and a lasting distrust of intelligence",
+        "source": "https://en.wikipedia.org/wiki/2003_invasion_of_Iraq"
+      },
+      {
+        "id": "F-2003-02",
+        "domain": "MACHINE",
+        "title": "iTunes Store",
+        "when": "28 April 2003",
+        "where": "Cupertino, California",
+        "body": "Apple opened a store where songs could be bought legally for ninety-nine cents each. It started on Mac; Windows arrived in October. Music had been shared for years. Now it could be purchased one track at a time, with the labels on board.",
+        "why": "The song became a purchasable unit again",
+        "after": "The end of the album era, and a catalog that became an iCloud",
+        "source": "https://en.wikipedia.org/wiki/ITunes_Store"
+      },
+      {
+        "id": "F-2003-03",
+        "domain": "SCREEN",
+        "title": "The Return of the King",
+        "when": "2003",
+        "where": "New Zealand",
+        "body": "Peter Jackson closed the Lord of the Rings trilogy with a sprawling finale that swept the Oscars, including Best Picture. Frodo's journey ended, the Ring went into the fire, and a fantasy saga became one of cinema's most awarded achievements.",
+        "why": "The fantasy trilogy stuck the landing",
+        "after": "Eleven Oscars, and a high-water mark for the blockbuster epic",
+        "source": "https://en.wikipedia.org/wiki/The_Lord_of_the_Rings:_The_Return_of_the_King"
+      },
+      {
+        "id": "F-2003-04",
+        "domain": "SOUND",
+        "title": "Dangerously in Love",
+        "when": "20 June 2003",
+        "where": "New York",
+        "body": "Beyonce stepped out of Destiny's Child with a debut solo album that fused R&B, hip-hop, and ballads. 'Crazy in Love' made her a star in her own right, and the record turned a group member into a headlining force.",
+        "why": "A group member claimed the spotlight alone",
+        "after": "A solo career that became the defining pop platform of the decade",
+        "source": "https://en.wikipedia.org/wiki/Dangerously_in_Love"
+      },
+      {
+        "id": "F-2003-05",
+        "domain": "IDEA",
+        "title": "The Da Vinci Code",
+        "when": "2003",
+        "where": "United States",
+        "body": "Dan Brown's novel turned art history and secret societies into a publishing phenomenon built on a code hidden in a painting. Critics dismissed it; readers devoured it. It became one of the best-selling books ever and a global argument about faith and history.",
+        "why": "A thriller became a worldwide argument",
+        "after": "A publishing franchise, and a public hungry for hidden meanings",
+        "source": "https://en.wikipedia.org/wiki/The_Da_Vinci_Code"
+      },
+      {
+        "id": "F-2003-06",
+        "domain": "LIFE",
+        "title": "Goodridge v. Public Health",
+        "when": "18 November 2003",
+        "where": "Massachusetts",
+        "body": "Massachusetts' highest court ruled that excluding same-sex couples from marriage violated the state constitution. It was the first such ruling in the United States. Licenses followed in May 2004, and the national debate over marriage equality moved from theory to law.",
+        "why": "A state became the first to open marriage",
+        "after": "Same-sex marriage licenses, and a fight that reached the Supreme Court",
+        "source": "https://en.wikipedia.org/wiki/Goodridge_v._Department_of_Public_Health"
+      }
+    ]
+  },
+  {
+    "year": 2004,
+    "seal": "THE WAVE",
+    "title": "The year the ocean reached inland",
+    "note": "An earthquake under the Indian Ocean became the deadliest tsunami in modern memory, and the world watched the water arrive on camera. The same year put a search engine on the stock market, gave a social network its first students, and taught a robot to love a woman's mind.",
+    "finds": [
+      {
+        "id": "F-2004-01",
+        "domain": "EVENT",
+        "title": "Indian Ocean tsunami",
+        "when": "26 December 2004",
+        "where": "Indian Ocean / South Asia",
+        "body": "A magnitude 9.2 undersea earthquake off Sumatra generated waves that struck fourteen countries. An estimated 227,898 people died, many within minutes. The disaster exposed a gap in ocean warning systems that cost far more than the technology to fix it.",
+        "why": "The ocean became a wall at holiday coasts",
+        "after": "A global tsunami warning system, and a lesson in disaster response",
+        "source": "https://en.wikipedia.org/wiki/2004_Indian_Ocean_earthquake_and_tsunami"
+      },
+      {
+        "id": "F-2004-02",
+        "domain": "EVENT",
+        "title": "Google goes public",
+        "when": "19 August 2004",
+        "where": "NASDAQ / Mountain View",
+        "body": "Google sold 19.6 million shares at eighty-five dollars each under the ticker GOOGL. The search company that had started in a garage now had a market value in the tens of billions, and its founders became the faces of a new kind of wealth.",
+        "why": "Search turned into one of the world's biggest businesses",
+        "after": "The ad-funded internet economy, and a company that ate everything",
+        "source": "https://en.wikipedia.org/wiki/Google_IPO"
+      },
+      {
+        "id": "F-2004-03",
+        "domain": "LIFE",
+        "title": "TheFacebook",
+        "when": "4 February 2004",
+        "where": "Harvard University",
+        "body": "Mark Zuckerberg launched a social network for Harvard students from his dorm room. It spread to other campuses, then to everyone. What began as a digital yearbook became the place where a huge share of the world keeps its relationships.",
+        "why": "Friendship acquired a permanent public record",
+        "after": "Two billion accounts, and a new vocabulary for being connected",
+        "source": "https://en.wikipedia.org/wiki/Facebook"
+      },
+      {
+        "id": "F-2004-04",
+        "domain": "SCREEN",
+        "title": "Eternal Sunshine of the Spotless Mind",
+        "when": "2004",
+        "where": "United States",
+        "body": "Michel Gondry directed Charlie Kaufman's script about a man who has his memories of an ex-lover erased, then falls for her again. It bent time, settings, and the self into a romance that treated heartbreak as a puzzle box.",
+        "why": "Memory became a breakup you could edit",
+        "after": "A cult classic, and a lasting argument about what forgetting costs",
+        "source": "https://en.wikipedia.org/wiki/Eternal_Sunshine_of_the_Spotless_Mind"
+      },
+      {
+        "id": "F-2004-05",
+        "domain": "SOUND",
+        "title": "The College Dropout",
+        "when": "10 February 2004",
+        "where": "Chicago, Illinois",
+        "body": "Kanye West's debut traded the hardened gangster pose for soul samples, church echoes, and jokes about his own missed degree. It made him a star and opened the door for a more confessional, producer-led kind of rap.",
+        "why": "Rap admitted doubt and went to church",
+        "after": "The producer as auteur, and a decade of emotionally loud hip-hop",
+        "source": "https://en.wikipedia.org/wiki/The_College_Dropout"
+      },
+      {
+        "id": "F-2004-06",
+        "domain": "IDEA",
+        "title": "The Wisdom of Crowds",
+        "when": "2004",
+        "where": "United States",
+        "body": "James Surowiecki's book argued that large groups often make better decisions than experts, provided they are diverse, independent, and organized. It became a favorite of the early web, where aggregation looked like a new way to be right.",
+        "why": "The crowd got a theory of its own",
+        "after": "Wikipedia's credibility, prediction markets, and the logic of the feed",
+        "source": "https://en.wikipedia.org/wiki/The_Wisdom_of_Crowds"
+      }
+    ]
+  },
+  {
+    "year": 2005,
+    "seal": "WATER AND WIRE",
+    "title": "The year a city drowned and everyone started filming",
+    "note": "A hurricane exposed a city's fragility on live television while a video site gave everyone a channel. An economist made statistics feel scandalous, a space opera closed a saga, and a virus crossed continents on the wings of birds. The year's biggest forces were water, wire, and fear.",
+    "finds": [
+      {
+        "id": "F-2005-01",
+        "domain": "EVENT",
+        "title": "Hurricane Katrina",
+        "when": "29 August 2005",
+        "where": "Louisiana / Mississippi",
+        "body": "Katrina made landfall near Buras-Triumph, Louisiana, and the levees failed around New Orleans. Roughly 1,392 people died and damage reached 125 billion dollars. The images of a flooded city became an indictment of preparation and response.",
+        "why": "A rich country failed its most vulnerable city",
+        "after": "Rebuilt levees, a shrunken New Orleans, and a permanent question",
+        "source": "https://en.wikipedia.org/wiki/Hurricane_Katrina"
+      },
+      {
+        "id": "F-2005-02",
+        "domain": "MACHINE",
+        "title": "YouTube",
+        "when": "14 February 2005",
+        "where": "San Mateo, California",
+        "body": "Chad Hurley, Jawed Karim, and Steve Chen started a site for uploading and sharing video. It was one of many, but it won. Within a year Google bought it, and 'YouTube' became a verb meaning both the platform and the act of watching.",
+        "why": "Anyone with a camera now had an audience",
+        "after": "The video-first internet, influencers, and a trillion-dollar ad machine",
+        "source": "https://en.wikipedia.org/wiki/YouTube"
+      },
+      {
+        "id": "F-2005-03",
+        "domain": "IDEA",
+        "title": "Freakonomics",
+        "when": "12 April 2005",
+        "where": "United States",
+        "body": "Steven Levitt and Stephen Dubner applied economic thinking to abortion, crime, parenting, and sumo wrestling. The book made data feel like a scandal and assumptions feel like a con. Economists complained; millions read it anyway.",
+        "why": "Statistics got a mass-market megaphone",
+        "after": "The data-journalism boom, and a public suspicious of received wisdom",
+        "source": "https://en.wikipedia.org/wiki/Freakonomics"
+      },
+      {
+        "id": "F-2005-04",
+        "domain": "SCREEN",
+        "title": "Revenge of the Sith",
+        "when": "2005",
+        "where": "United States",
+        "body": "George Lucas closed the Star Wars prequels with a film about a knight's fall into darkness. It made billions, divided fans, and ended a saga that had shaped cinema for three decades. Anakin Skywalker finally became Darth Vader.",
+        "why": "A generation's space opera reached its end",
+        "after": "The saga as a lifelong franchise, and endless debate over the prequels",
+        "source": "https://en.wikipedia.org/wiki/Star_Wars_Episode_III:_Revenge_of_the_Sith"
+      },
+      {
+        "id": "F-2005-05",
+        "domain": "SOUND",
+        "title": "Demon Days",
+        "when": "May 2005",
+        "where": "Manchester, England",
+        "body": "Gorillaz, the animated band behind a cartoon world, released a record that moved from bright pop to war-torn dread. 'Feel Good Inc.' became its signature. It proved a virtual group could make an album that felt utterly real.",
+        "why": "A cartoon band made music that carried weight",
+        "after": "Virtual artists, visual albums, and a template for the animated pop star",
+        "source": "https://en.wikipedia.org/wiki/Demon_Days"
+      },
+      {
+        "id": "F-2005-06",
+        "domain": "LIFE",
+        "title": "H5N1 spreads",
+        "when": "2005",
+        "where": "Vietnam / China / Eurasia",
+        "body": "In January an avian flu outbreak hit 33 of Vietnam's 64 cities and provinces, forcing the culling of nearly 1.2 million poultry. In April over 6,000 migratory birds died at Qinghai Lake in China. By year's end H5N1 had reached Turkey, Romania, Russia, and Kuwait.",
+        "why": "A bird virus crossed the map toward Europe",
+        "after": "Pandemic stockpiles, culling orders, and a world watching the birds",
+        "source": "https://en.wikipedia.org/wiki/Influenza_A_virus_subtype_H5N1"
+      }
+    ]
+  }
+]

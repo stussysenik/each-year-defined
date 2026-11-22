@@ -1,0 +1,224 @@
+[
+  {
+    "year": 2024,
+    "seal": "NEW ORACLE",
+    "title": "The year the machine joined the room",
+    "note": "GPT-4o heard and saw, and AlphaFold won a Nobel for folding proteins — the machine had become a genuine collaborator. Humans kept their own rituals: an open-air Olympics in Paris, a rap battle turned anthem, a desert blockbuster, and an election that returned Trump to power.",
+    "finds": [
+      {
+        "id": "F-2024-01",
+        "domain": "MACHINE",
+        "title": "GPT-4o makes the machine conversational",
+        "when": "13 May 2024",
+        "where": "San Francisco, California",
+        "body": "OpenAI released GPT-4o, its first model to process text, audio and vision in one system. It answered spoken questions in about 232 milliseconds and cut API costs roughly in half.",
+        "why": "a chatbot that could hear and see felt like a colleague",
+        "after": "every major model became multimodal by default",
+        "source": "https://openai.com/index/hello-gpt-4o"
+      },
+      {
+        "id": "F-2024-02",
+        "domain": "IDEA",
+        "title": "AlphaFold earns a Nobel, folding biology into code",
+        "when": "9 October 2024",
+        "where": "Stockholm, Sweden",
+        "body": "David Baker, Demis Hassabis and John Jumper shared the chemistry Nobel for protein design and prediction. AlphaFold2 has mapped about 200 million protein structures for more than two million users worldwide.",
+        "why": "a fifty-year biology puzzle fell to a neural network",
+        "after": "AI became a standard instrument of laboratory science",
+        "source": "https://www.nobelprize.org/prizes/chemistry/2024/press-release"
+      },
+      {
+        "id": "F-2024-03",
+        "domain": "EVENT",
+        "title": "Paris stages the first open-air Olympic opening",
+        "when": "26 July – 11 August 2024",
+        "where": "Paris, France",
+        "body": "The Summer Games opened on the Seine, the first opening ceremony held outside a stadium. Some 329 events across 32 sports included breakdancing's debut, with equal numbers of male and female athletes.",
+        "why": "the Games rebuilt themselves around spectacle and parity",
+        "after": "the river ceremony became the new Olympic template",
+        "source": "https://en.wikipedia.org/wiki/Chronological_summary_of_the_2024_Summer_Olympics"
+      },
+      {
+        "id": "F-2024-04",
+        "domain": "SOUND",
+        "title": "'Not Like Us' turns a rap feud into an anthem",
+        "when": "4 May 2024",
+        "where": "Los Angeles, California",
+        "body": "Kendrick Lamar dropped the Drake diss track during a feud, and it debuted at number one with 70.9 million streams. It spent a record 25 weeks atop the Hot Rap Songs chart.",
+        "why": "a diss track became a stadium-wide singalong",
+        "after": "the track swept five Grammys the following February",
+        "source": "https://www.billboard.com/lists/kendrick-lamar-not-like-us-hot-100-number-one-debut"
+      },
+      {
+        "id": "F-2024-05",
+        "domain": "SCREEN",
+        "title": "Dune: Part Two brings the desert to the big screen",
+        "when": "1 March 2024",
+        "where": "Worldwide",
+        "body": "Denis Villeneuve's sequel drew crowds back to theaters, earning about $715 million worldwide. It became the seventh highest-grossing film of 2024 and a rallying point for the big-screen experience.",
+        "why": "a tentpole proved theaters still had gravity",
+        "after": "its success greenlit the final installment",
+        "source": "https://en.wikipedia.org/wiki/Dune:_Part_Two"
+      },
+      {
+        "id": "F-2024-06",
+        "domain": "EVENT",
+        "title": "Trump returns to the White House",
+        "when": "5 November 2024",
+        "where": "Washington, D.C., United States",
+        "body": "Donald Trump defeated Kamala Harris with 312 electoral votes to 226 and about 77 million popular votes, becoming the 47th president. The AP called the race in the early hours of 6 November.",
+        "why": "a divided country braced for a sharp reversal",
+        "after": "a second Trump term reshaped policy and courts",
+        "source": "https://www.archives.gov/electoral-college/2024"
+      }
+    ]
+  },
+  {
+    "year": 2025,
+    "seal": "FIRSTS",
+    "title": "Firsts arrived from the Vatican, the markets and the stars",
+    "note": "DeepSeek's cheap reasoning model shattered AI assumptions and wiped billions off Nvidia before the chipmaker itself became the first company worth four trillion dollars. An American pope, a swept Grammy, an Oscar for Anora and a third interstellar visitor made 2025 a year of firsts.",
+    "finds": [
+      {
+        "id": "F-2025-01",
+        "domain": "MACHINE",
+        "title": "DeepSeek-R1 stuns the AI industry",
+        "when": "20 January 2025",
+        "where": "Hangzhou, China",
+        "body": "Chinese lab DeepSeek released R1, an open reasoning model it said matched OpenAI's o1, under an MIT license. Days later Nvidia shed about $593 billion in market value, the largest one-day loss on record.",
+        "why": "a cheap open model broke the AI cost assumption",
+        "after": "reasoning models became the industry's new baseline",
+        "source": "https://www.reuters.com/technology/chinas-deepseek-sets-off-ai-market-rout-2025-01-27/"
+      },
+      {
+        "id": "F-2025-02",
+        "domain": "SOUND",
+        "title": "'Not Like Us' sweeps the 2025 Grammys",
+        "when": "2 February 2025",
+        "where": "Los Angeles, California",
+        "body": "Kendrick Lamar's diss track won all five categories it entered, taking Record of the Year, Song of the Year, Best Rap Song, Best Rap Performance and Best Music Video. It turned a feud into a certified awards sweep.",
+        "why": "a rap feud peaked at the industry's top table",
+        "after": "the track headlined the Super Bowl halftime show",
+        "source": "https://www.grammy.com/news/2025-grammys-nominations-full-winners-nominees-list/"
+      },
+      {
+        "id": "F-2025-03",
+        "domain": "SCREEN",
+        "title": "Anora takes Best Picture at the 97th Oscars",
+        "when": "2 March 2025",
+        "where": "Los Angeles, California",
+        "body": "Sean Baker's Anora won five Academy Awards, including Best Picture, Director, Actress, Editing and Original Screenplay. The independent film about a Brooklyn sex worker swept the major categories at the 97th ceremony.",
+        "why": "a small independent film ruled the Academy",
+        "after": "indie filmmaking reclaimed the awards spotlight",
+        "source": "https://www.oscars.org/oscars/ceremonies/2025"
+      },
+      {
+        "id": "F-2025-04",
+        "domain": "EVENT",
+        "title": "The first American pope takes the name Leo",
+        "when": "8 May 2025",
+        "where": "Vatican City",
+        "body": "Cardinal Robert Francis Prevost was elected the 267th pope, becoming the first American and first Augustinian to lead the Catholic Church. Born in Chicago in 1955, he had spent years as a missionary in Peru.",
+        "why": "the Vatican broke a centuries-old American barrier",
+        "after": "Leo XIV shifted the Church's global balance",
+        "source": "https://www.vatican.va/content/leo-xiv/en/biography/documents/biografia_leone-xiv.html"
+      },
+      {
+        "id": "F-2025-05",
+        "domain": "MACHINE",
+        "title": "Nvidia becomes the first four-trillion-dollar company",
+        "when": "9 July 2025",
+        "where": "Nasdaq, New York",
+        "body": "Nvidia's shares pushed its market value above $4 trillion, the first public company ever to reach that mark. The milestone capped a run driven by demand for the AI chips behind the industry's boom.",
+        "why": "chip demand turned a company into a $4T landmark",
+        "after": "valuation became the scoreboard of the AI race",
+        "source": "https://www.reuters.com/business/view-nvidia-becomes-first-company-hit-4-trillion-market-value-2025-07-09/"
+      },
+      {
+        "id": "F-2025-06",
+        "domain": "IDEA",
+        "title": "A third interstellar object visits the Solar System",
+        "when": "1 July 2025",
+        "where": "Río Hurtado, Chile",
+        "body": "Astronomers at the ATLAS survey in Chile discovered 3I/ATLAS, only the third known object to pass through our Solar System from another star. It reached perihelion near the Sun in late October and passed Earth in December.",
+        "why": "a visitor from another star sharpened cosmic perspective",
+        "after": "astronomers readied surveys for more such visitors",
+        "source": "https://science.nasa.gov/solar-system/comets/3i-atlas/"
+      }
+    ]
+  },
+  {
+    "year": 2026,
+    "seal": "NEW CHAMPIONS",
+    "title": "A year of new champions and higher thresholds",
+    "note": "Through 22 November 2026, this unfinished year has been measured in broken records: Spain's World Cup double, a US hockey gold 46 years in coming, Bad Bunny's historic Grammy and Spider-Man's box-office run. The Nobel prizes mapped the brain and the neutrino sky, while GPT-6.2 crossed a self-improvement threshold.",
+    "finds": [
+      {
+        "id": "F-2026-01",
+        "domain": "EVENT",
+        "title": "USA hockey ends a 46-year Olympic wait",
+        "when": "6–22 February 2026",
+        "where": "Milan and Cortina, Italy",
+        "body": "The Milano Cortina Games drew about 2,900 athletes across 116 events, closing at Verona's Arena with two cauldrons extinguished in Milan and Cortina. The US men's hockey team beat Canada 2–1 in overtime on a Jack Hughes goal for its first gold since 1980.",
+        "why": "a 46-year drought weighed on US hockey",
+        "after": "hockey reclaimed its place in US winter lore",
+        "source": "https://www.olympics.com/en/news/winter-olympics-2026-highlights-daily-results-milano-cortina-22-february"
+      },
+      {
+        "id": "F-2026-02",
+        "domain": "SOUND",
+        "title": "Bad Bunny makes Grammy history with Album of the Year",
+        "when": "1 February 2026",
+        "where": "Los Angeles, California",
+        "body": "At the 68th Grammys, Bad Bunny won Album of the Year for DeBÍ TiRAR MáS FOToS, the first Spanish-language album to take the top prize. Kendrick Lamar and SZA took Record of the Year for luther.",
+        "why": "the Grammys' biggest prize crossed a language barrier",
+        "after": "global pop claimed the industry's center",
+        "source": "https://www.grammy.com/news/2026-grammys-nominations-full-winners-nominees-list"
+      },
+      {
+        "id": "F-2026-03",
+        "domain": "EVENT",
+        "title": "Spain completes the World Cup double",
+        "when": "19 July 2026",
+        "where": "East Rutherford, New Jersey",
+        "body": "Spain beat Argentina 1–0 after extra time in the first 48-team World Cup final, Ferran Torres scoring in the 106th minute. The 104-match tournament drew 6.8 million spectators, and Spain became the first nation to hold both the men's and women's World Cups.",
+        "why": "a larger field changed the tournament's scale",
+        "after": "Spain owned both crowns of world football",
+        "source": "https://www.fifa.com/en/tournaments/mens/worldcup/2026/articles/spain-argentina-final-report-highlights"
+      },
+      {
+        "id": "F-2026-04",
+        "domain": "SCREEN",
+        "title": "Spider-Man breaks the box-office ceiling",
+        "when": "31 July 2026",
+        "where": "Worldwide",
+        "body": "Spider-Man: Brand New Day opened to a record $360.1 million and reached about $2.5 billion worldwide, the year's top film. It became the fastest title to $800 million, in 19 days, as summer 2026 set a $4.76 billion domestic record.",
+        "why": "theaters needed a single unifying event",
+        "after": "the summer release became a $4.76B season",
+        "source": "https://people.com/highest-grossing-movies-of-2026-12064155"
+      },
+      {
+        "id": "F-2026-05",
+        "domain": "IDEA",
+        "title": "Nobels honor the optics of mind and the sky's ghosts",
+        "when": "6–12 October 2026",
+        "where": "Stockholm and Oslo",
+        "body": "The 2026 medicine prize went to Karl Deisseroth, Peter Hegemann and Georg Nagel for optogenetics, the physics prize to Francis Halzen for high-energy neutrinos detected by IceCube. Ten laureates were honored across six categories, from chemistry to economics.",
+        "why": "light switches and cosmic ghosts won science's crown",
+        "after": "optogenetics entered the mainstream toolkit",
+        "source": "https://www.nobelprize.org/all-nobel-prizes-2026/"
+      },
+      {
+        "id": "F-2026-06",
+        "domain": "MACHINE",
+        "title": "GPT-6.2 clears a self-improvement threshold",
+        "when": "17 November 2026",
+        "where": "San Francisco, California",
+        "body": "OpenAI released GPT-6.2 Astra and Sol on 17 November. Astra was the first externally released OpenAI model to meet the company's High threshold for AI self-improvement; API pricing ran $8 and $40 per million input and output tokens, against Sol's $2 and $10.",
+        "why": "a model was judged ready to improve itself",
+        "after": "the self-improvement debate moved to policy",
+        "source": "https://openai.com/index/introducing-gpt-6-2-astra-sol"
+      }
+    ]
+  }
+]

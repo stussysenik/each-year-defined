@@ -1,0 +1,446 @@
+[
+  {
+    "year": 2012,
+    "seal": "HIGGS FIELD",
+    "title": "The year the missing piece turned up",
+    "note": "A particle long predicted turned up in a Swiss tunnel, and a rover the size of a car began reading the rocks of Mars. A Korean single crossed a billion views, an assembly of superheroes opened the summer, and a social network sold shares to the public. The century's new instruments were now measuring everything from mass to attention.",
+    "finds": [
+      {
+        "id": "F-2012-01",
+        "domain": "MACHINE",
+        "title": "The Higgs boson",
+        "when": "4 July 2012",
+        "where": "CERN, Geneva",
+        "body": "The ATLAS and CMS teams reported a new particle near 125 gigaelectronvolts, matching the boson proposed in 1964. It was the last missing piece of the Standard Model and the first direct evidence of the field that gives particles mass.",
+        "why": "A fifty-year-old prediction became a measured particle",
+        "after": "A complete Standard Model, and a new kind of particle physics",
+        "source": "https://home.cern/science/physics/higgs-boson"
+      },
+      {
+        "id": "F-2012-02",
+        "domain": "MACHINE",
+        "title": "Curiosity on Mars",
+        "when": "6 August 2012",
+        "where": "Gale Crater, Mars",
+        "body": "A one-tonne nuclear-powered rover descended on a sky crane and touched down in Gale Crater. Its drills and spectrometers soon found evidence of an ancient lake bed, turning a landing into a long investigation of whether Mars could once have supported life.",
+        "why": "A laboratory arrived on another planet",
+        "after": "A decade of drilling, and the case for a wetter Mars",
+        "source": "https://science.nasa.gov/mission/msl-curiosity/"
+      },
+      {
+        "id": "F-2012-03",
+        "domain": "SOUND",
+        "title": "Gangnam Style",
+        "when": "15 July 2012",
+        "where": "Seoul / YouTube",
+        "body": "Psy's absurd horse-riding dance and synth hook travelled by shares rather than radio. On 21 December the video became the first to reach one billion views, a threshold no song had crossed and a measure of reach that video platforms had invented for themselves.",
+        "why": "A song became a measurable unit of global attention",
+        "after": "The viral video as a career, and view counts as currency",
+        "source": "https://en.wikipedia.org/wiki/Gangnam_Style"
+      },
+      {
+        "id": "F-2012-04",
+        "domain": "EVENT",
+        "title": "London 2012",
+        "when": "27 July 2012",
+        "where": "London, England",
+        "body": "The Games opened at the Olympic Stadium and ran until 12 August, with 204 nations competing in 302 events. London became the first city to host three Summer Olympics, and the broadcasts and volunteer army made the event feel stitched into the city itself.",
+        "why": "A city hosted the world for the third time",
+        "after": "A legacy debate, and the Games as urban reinvention",
+        "source": "https://en.wikipedia.org/wiki/2012_Summer_Olympics"
+      },
+      {
+        "id": "F-2012-05",
+        "domain": "SCREEN",
+        "title": "The Avengers",
+        "when": "4 May 2012",
+        "where": "United States",
+        "body": "Marvel brought Iron Man, Thor, Captain America, and the rest into one film after five years of linked releases. The gamble paid: it earned over a billion dollars and made the shared cinematic universe the dominant business model in Hollywood.",
+        "why": "A studio's long bet turned into a blueprint",
+        "after": "The franchise universe, and a decade shaped by crossovers",
+        "source": "https://en.wikipedia.org/wiki/The_Avengers_(film)"
+      },
+      {
+        "id": "F-2012-06",
+        "domain": "IDEA",
+        "title": "Facebook goes public",
+        "when": "18 May 2012",
+        "where": "New York",
+        "body": "Facebook listed at thirty-eight dollars a share, valuing the company near one hundred billion dollars in the largest internet offering to date. The debut made a social network a public asset and put user attention under the same scrutiny as earnings.",
+        "why": "Attention became a line item on a public balance sheet",
+        "after": "The platform economy, and the question of what a user is worth",
+        "source": "https://en.wikipedia.org/wiki/Facebook#Initial_public_offering"
+      }
+    ]
+  },
+  {
+    "year": 2013,
+    "seal": "NOTHING PRIVATE",
+    "title": "The year the watchers were watched",
+    "note": "A former contractor exposed the machinery of state surveillance, and a streaming service proved it could make prestige television. A French duo made an electronic album an awards-night fixture, a phone learned to read a fingerprint, and a cable drama ended on a desert horizon. In February a dance in a rented house became the year's first viral joke.",
+    "finds": [
+      {
+        "id": "F-2013-01",
+        "domain": "EVENT",
+        "title": "The Snowden disclosures",
+        "when": "6 June 2013",
+        "where": "Hong Kong / Washington",
+        "body": "Edward Snowden gave The Guardian documents revealing the NSA's bulk collection of telephone records and online data. The leaks exposed programs whose scale had been secret and opened a lasting argument about security, privacy, and the reach of the state.",
+        "why": "Surveillance moved from suspicion to documented fact",
+        "after": "Encryption by default, and a generation of privacy law",
+        "source": "https://www.theguardian.com/world/2013/jun/06/nsa-phone-records-verizon-court-order"
+      },
+      {
+        "id": "F-2013-02",
+        "domain": "SCREEN",
+        "title": "House of Cards",
+        "when": "1 February 2013",
+        "where": "Netflix",
+        "body": "Netflix released all thirteen episodes of its political drama at once, bypassing the weekly schedule that had shaped television for decades. Kevin Spacey's Frank Underwood made streaming a home for prestige fiction, not just a library of older shows.",
+        "why": "A television season became a single object",
+        "after": "Binge-watching, and the streaming arms race in originals",
+        "source": "https://en.wikipedia.org/wiki/House_of_Cards_(American_TV_series)"
+      },
+      {
+        "id": "F-2013-03",
+        "domain": "SOUND",
+        "title": "Random Access Memories",
+        "when": "17 May 2013",
+        "where": "Paris / Los Angeles",
+        "body": "Daft Punk spent years recording with live musicians and vintage equipment, then released an album that treated disco as an archive to be rebuilt. Get Lucky became its signature, and the record swept the Grammys with a warmth the duo had never shown.",
+        "why": "Electronic music looked backward and found a future",
+        "after": "A disco revival, and the album as a comeback event",
+        "source": "https://en.wikipedia.org/wiki/Random_Access_Memories"
+      },
+      {
+        "id": "F-2013-04",
+        "domain": "MACHINE",
+        "title": "iPhone 5s",
+        "when": "20 September 2013",
+        "where": "Cupertino, California",
+        "body": "Apple added a fingerprint sensor below the home button and a 64-bit processor to its phone. Touch ID turned a biometric into an everyday gesture, and the A7 set a new ceiling for what a pocket device could compute.",
+        "why": "A fingerprint replaced the password at the point of use",
+        "after": "Biometric login, and 64-bit computing in every pocket",
+        "source": "https://en.wikipedia.org/wiki/IPhone_5s"
+      },
+      {
+        "id": "F-2013-05",
+        "domain": "SCREEN",
+        "title": "Breaking Bad ends",
+        "when": "29 September 2013",
+        "where": "Albuquerque / AMC",
+        "body": "The finale closed a five-season story of a chemistry teacher turned methamphetamine manufacturer. Walt's last hours in the desert gave cable drama one of its most discussed endings and lifted a show that had begun modestly into a cultural reference point.",
+        "why": "A cable drama earned the weight of a classic",
+        "after": "The antihero's golden age, and a new standard for endings",
+        "source": "https://en.wikipedia.org/wiki/Breaking_Bad"
+      },
+      {
+        "id": "F-2013-06",
+        "domain": "LIFE",
+        "title": "The Harlem Shake",
+        "when": "February 2013",
+        "where": "Internet",
+        "body": "A thirty-second format spread across YouTube: one person dancing alone, then a cut to a crowd in masks and strange clothes. Millions copied it in offices, schools, and boats, making a short joke into the year's most imitated piece of behavior.",
+        "why": "Imitation became the fastest way to join a trend",
+        "after": "The challenge format, and dance as a shareable template",
+        "source": "https://en.wikipedia.org/wiki/Harlem_Shake"
+      }
+    ]
+  },
+  {
+    "year": 2014,
+    "seal": "ICE AND FEVER",
+    "title": "The year the world watched a fever",
+    "note": "A bucket of ice water turned a rare disease into a household word and raised over a hundred million dollars. A speaker arrived that answered to a name, a pop album rewrote a feud in public, and a film shot over twelve years opened to silence and then applause. In August the World Health Organization declared an epidemic a threat to the whole world.",
+    "finds": [
+      {
+        "id": "F-2014-01",
+        "domain": "LIFE",
+        "title": "The Ice Bucket Challenge",
+        "when": "July–August 2014",
+        "where": "United States / worldwide",
+        "body": "People poured ice water over themselves, nominated friends, and donated to amyotrophic lateral sclerosis research. The campaign raised more than one hundred million dollars in weeks and funded laboratories that later identified a gene linked to the disease.",
+        "why": "A stunt turned into a funding mechanism",
+        "after": "A gene discovery, and a model for cause-driven virality",
+        "source": "https://en.wikipedia.org/wiki/ALS_Ice_Bucket_Challenge"
+      },
+      {
+        "id": "F-2014-02",
+        "domain": "MACHINE",
+        "title": "Amazon Echo",
+        "when": "6 November 2014",
+        "where": "Seattle, Washington",
+        "body": "Amazon shipped a cylindrical speaker that listened for a wake word and answered spoken requests. Echo brought a voice interface into the home without a screen, and its assistant quietly became a fixture of the kitchen and the bedside.",
+        "why": "A room gained an interface that spoke back",
+        "after": "Voice assistants, smart homes, and always-listening devices",
+        "source": "https://en.wikipedia.org/wiki/Amazon_Echo"
+      },
+      {
+        "id": "F-2014-03",
+        "domain": "SOUND",
+        "title": "1989",
+        "when": "27 October 2014",
+        "where": "New York",
+        "body": "Taylor Swift released an album built from synthesized pop and wrote in public about the difference between a private person and a public one. It sold over a million copies in its first week and turned a career pivot into a statement about authorship.",
+        "why": "A pop star took control of her own story",
+        "after": "The album as manifesto, and a debate over artistic ownership",
+        "source": "https://en.wikipedia.org/wiki/1989_(Taylor_Swift_album)"
+      },
+      {
+        "id": "F-2014-04",
+        "domain": "SCREEN",
+        "title": "Boyhood",
+        "when": "19 January 2014",
+        "where": "Sundance / Austin, Texas",
+        "body": "Richard Linklater filmed the same family for twelve years, using the actors' real ages as the story's clock. The premiere at Sundance turned a patient experiment into one of the year's most praised films, and a coming-of-age story into a record of time itself.",
+        "why": "Time itself became the film's main character",
+        "after": "A new tolerance for long-form filmmaking, and a lasting critical darling",
+        "source": "https://en.wikipedia.org/wiki/Boyhood"
+      },
+      {
+        "id": "F-2014-05",
+        "domain": "EVENT",
+        "title": "Ebola declared a global emergency",
+        "when": "8 August 2014",
+        "where": "West Africa / Geneva",
+        "body": "The World Health Organization declared the Ebola outbreak in Guinea, Liberia, and Sierra Leone a public health emergency of international concern. It was the agency's strongest alarm, and hospitals in several countries began preparing for cases they had never treated.",
+        "why": "A regional outbreak was named a threat to everyone",
+        "after": "Emergency response reform, and a fear of borders closing",
+        "source": "https://en.wikipedia.org/wiki/Ebola_outbreak_in_West_Africa"
+      },
+      {
+        "id": "F-2014-06",
+        "domain": "MACHINE",
+        "title": "Apple Watch unveiled",
+        "when": "9 September 2014",
+        "where": "Cupertino, California",
+        "body": "Apple showed a watch that tracked fitness, displayed notifications, and tapped the wrist instead of waking a phone. It went on sale the following April in several editions, including a gold model priced far above the others.",
+        "why": "The wrist became a screen and a sensor",
+        "after": "The wearable category, and a market for health on the body",
+        "source": "https://www.apple.com/newsroom/2014/09/09Apple-Unveils-Apple-Watch-Apples-Most-Personal-Device-Ever/"
+      }
+    ]
+  },
+  {
+    "year": 2015,
+    "seal": "CLOSE ENCOUNTER",
+    "title": "The year the far edge came into focus",
+    "note": "A spacecraft flew past Pluto after nine years and sent back the first clear images of a world that had been a blur for decades. Adele returned with a quiet album that sold by the million, and a galaxy far away returned to cinemas. A photograph of a dress split the internet, a watch reached wrists, and in Nepal the ground moved.",
+    "finds": [
+      {
+        "id": "F-2015-01",
+        "domain": "MACHINE",
+        "title": "New Horizons at Pluto",
+        "when": "14 July 2015",
+        "where": "Pluto / Johns Hopkins",
+        "body": "After a nine-year voyage, a piano-sized probe passed within twelve thousand kilometres of Pluto and photographed mountains of frozen nitrogen. The images replaced an astronomical smudge with a landscape, and the mission continued outward into the Kuiper Belt.",
+        "why": "A distant dot resolved into a place",
+        "after": "A new map of the solar system's edge, and a decade onward",
+        "source": "https://en.wikipedia.org/wiki/New_Horizons"
+      },
+      {
+        "id": "F-2015-02",
+        "domain": "SOUND",
+        "title": "25",
+        "when": "20 November 2015",
+        "where": "London / Los Angeles",
+        "body": "Adele returned after four years with an album of piano ballads about memory and regret. It sold millions in its first week in several countries and broke streaming records, proving that a slow record could still dominate a fast market.",
+        "why": "Quiet songs won the loudest week in music",
+        "after": "The album as an event, and streaming numbers as a scoreboard",
+        "source": "https://en.wikipedia.org/wiki/25_(Adele_album)"
+      },
+      {
+        "id": "F-2015-03",
+        "domain": "SCREEN",
+        "title": "The Force Awakens",
+        "when": "18 December 2015",
+        "where": "Los Angeles",
+        "body": "J. J. Abrams opened a new chapter of Star Wars with familiar faces and new ones, shot on film after a long digital interlude. It broke box-office records in its first weekend and restored the series as a shared generational ritual.",
+        "why": "A dormant franchise became a common language again",
+        "after": "A new trilogy, and the blockbuster as an inherited event",
+        "source": "https://en.wikipedia.org/wiki/Star_Wars:_The_Force_Awakens"
+      },
+      {
+        "id": "F-2015-04",
+        "domain": "EVENT",
+        "title": "Nepal earthquake",
+        "when": "25 April 2015",
+        "where": "Kathmandu, Nepal",
+        "body": "A magnitude 7.8 earthquake struck near Kathmandu, followed by strong aftershocks. Nearly nine thousand people died, historic buildings collapsed, entire valleys were cut off, and the region's infrastructure proved unable to absorb the shock.",
+        "why": "A mountain country was broken in a single minute",
+        "after": "A long rebuild, and a study of fragile infrastructure",
+        "source": "https://en.wikipedia.org/wiki/2015_Nepal_earthquake"
+      },
+      {
+        "id": "F-2015-05",
+        "domain": "LIFE",
+        "title": "The Dress",
+        "when": "26 February 2015",
+        "where": "Internet",
+        "body": "A phone photograph of a blue-and-black or white-and-gold dress divided viewers into two camps that saw different colours in the same pixels. The argument escaped social media, and vision scientists used it to explain how the brain assumes a light source.",
+        "why": "A photograph proved that seeing is an interpretation",
+        "after": "A lesson in perception, and a shared joke with no answer",
+        "source": "https://en.wikipedia.org/wiki/The_dress"
+      },
+      {
+        "id": "F-2015-06",
+        "domain": "MACHINE",
+        "title": "Apple Watch ships",
+        "when": "24 April 2015",
+        "where": "United States / Australia",
+        "body": "After preorders opened on 10 April, the first watches reached customers and more than four million sold in the quarter. The device linked a phone to the body, counting steps and heartbeats while making the wrist a place for notifications.",
+        "why": "A computer moved onto the body as a constant companion",
+        "after": "Health tracking, watch apps, and a new daily ritual",
+        "source": "https://en.wikipedia.org/wiki/Apple_Watch"
+      }
+    ]
+  },
+  {
+    "year": 2016,
+    "seal": "THE NARROW EXIT",
+    "title": "The year the map and the machine both moved",
+    "note": "A narrow vote pulled a country out of a union, and a program taught itself to beat a champion at a game of patience. A phone game sent millions into the streets, an album turned private history into public accusation, and a small town on television became a household haunt. In Rio, the Games reached South America for the first time.",
+    "finds": [
+      {
+        "id": "F-2016-01",
+        "domain": "EVENT",
+        "title": "Brexit",
+        "when": "23 June 2016",
+        "where": "United Kingdom",
+        "body": "In a referendum on membership of the European Union, Leave won with 51.89 percent against 48.11 percent. The result overturned polling expectations, forced a prime minister's resignation, and began years of negotiation over what leaving would actually mean.",
+        "why": "A country chose uncertainty over a known arrangement",
+        "after": "A reordered map, and a long argument over sovereignty",
+        "source": "https://en.wikipedia.org/wiki/2016_United_Kingdom_European_Union_membership_referendum"
+      },
+      {
+        "id": "F-2016-02",
+        "domain": "MACHINE",
+        "title": "AlphaGo beats Lee Sedol",
+        "when": "12 March 2016",
+        "where": "Seoul, South Korea",
+        "body": "Google's program defeated one of the strongest Go players four games to one, using neural networks trained on both human games and self-play. A move in game two startled professionals, and a field long thought resistant to machines changed overnight.",
+        "why": "An intuition-heavy game fell to learned pattern",
+        "after": "The deep-learning boom, and a new fear about human expertise",
+        "source": "https://blog.google/innovation-and-ai/products/what-we-learned-in-seoul-with-alphago/"
+      },
+      {
+        "id": "F-2016-03",
+        "domain": "LIFE",
+        "title": "Pokémon Go",
+        "when": "6 July 2016",
+        "where": "United States / Australia",
+        "body": "An augmented-reality game sent players walking into parks and neighbourhoods to catch creatures layered over the real street. It passed five hundred million downloads within months, briefly making a phone camera a reason to leave the house.",
+        "why": "A screen sent people out into the physical world",
+        "after": "Location-based play, and a brief shared mania in public spaces",
+        "source": "https://en.wikipedia.org/wiki/Pok%C3%A9mon_Go"
+      },
+      {
+        "id": "F-2016-04",
+        "domain": "SOUND",
+        "title": "Lemonade",
+        "when": "23 April 2016",
+        "where": "New York",
+        "body": "Beyoncé released a visual album that moved through anger, infidelity, and inheritance, drawing on Southern and Black musical traditions. Critics treated it as a work of art and a political statement, and it tied her to a lineage of writers she would later credit.",
+        "why": "A pop album claimed the weight of an autobiography",
+        "after": "The visual album, and a wider conversation about Black art",
+        "source": "https://en.wikipedia.org/wiki/Lemonade_(album)"
+      },
+      {
+        "id": "F-2016-05",
+        "domain": "SCREEN",
+        "title": "Stranger Things, season one",
+        "when": "15 July 2016",
+        "where": "Netflix",
+        "body": "A small Indiana town, a missing boy, and a girl with powers arrived in eight episodes that wore its 1980s influences openly. Netflix's series became a summer phenomenon and gave the streaming service its own monster hit to stand beside its dramas.",
+        "why": "Nostalgia became a production formula that worked",
+        "after": "A franchise, and Netflix as a maker of event television",
+        "source": "https://en.wikipedia.org/wiki/Stranger_Things"
+      },
+      {
+        "id": "F-2016-06",
+        "domain": "EVENT",
+        "title": "Rio 2016",
+        "when": "5 August 2016",
+        "where": "Rio de Janeiro, Brazil",
+        "body": "The Games opened in Rio, the first Summer Olympics held in South America, with 207 nations and more than eleven thousand athletes. Rugby sevens and golf returned to the programme, and the event unfolded against a backdrop of political and environmental unease.",
+        "why": "The Olympic circuit crossed into a new hemisphere",
+        "after": "A Games remembered for its unease as much as its sport",
+        "source": "https://en.wikipedia.org/wiki/2016_Summer_Olympics"
+      }
+    ]
+  },
+  {
+    "year": 2017,
+    "seal": "BROKEN SILENCE",
+    "title": "The year the feed became the witness",
+    "note": "A Spanish-language single spent sixteen weeks at the top of the American chart and became the most-watched video on the platform. A phone marked ten years by removing the button everyone used, and a horror film made a year's sharpest joke about who gets believed. Women marched in cities across the world, a hashtag gathered millions of testimonies, and a toy divided schools.",
+    "finds": [
+      {
+        "id": "F-2017-01",
+        "domain": "SOUND",
+        "title": "Despacito",
+        "when": "13 January 2017",
+        "where": "Puerto Rico",
+        "body": "Luis Fonsi and Daddy Yankee released a reggaeton single that crossed language barriers without an English chorus. It tied the record for sixteen weeks at number one on the Hot 100 and became the first video to pass three billion views.",
+        "why": "A non-English pop song topped the American chart",
+        "after": "Latin pop's global turn, and records measured in billions",
+        "source": "https://en.wikipedia.org/wiki/Despacito"
+      },
+      {
+        "id": "F-2017-02",
+        "domain": "MACHINE",
+        "title": "iPhone X",
+        "when": "3 November 2017",
+        "where": "Cupertino, California",
+        "body": "Apple skipped the number nine for its tenth anniversary and released a phone with an edge-to-edge OLED screen, no home button, and face recognition in place of a fingerprint. It set the design that the next several years of phones would follow.",
+        "why": "The face replaced the finger as a key",
+        "after": "The notch, the gesture bar, and a thousand-dollar phone",
+        "source": "https://en.wikipedia.org/wiki/IPhone_X"
+      },
+      {
+        "id": "F-2017-03",
+        "domain": "SCREEN",
+        "title": "Get Out",
+        "when": "24 February 2017",
+        "where": "United States",
+        "body": "Jordan Peele's directorial debut turned a weekend visit to a family's estate into a study of racism disguised as liberal welcome. Made for roughly four and a half million dollars, it earned close to two hundred and sixty million and won an original screenplay Oscar.",
+        "why": "A horror film made politeness feel dangerous",
+        "after": "A new wave of social thriller, and an Oscar for a debut",
+        "source": "https://en.wikipedia.org/wiki/Get_Out"
+      },
+      {
+        "id": "F-2017-04",
+        "domain": "EVENT",
+        "title": "The Women's March",
+        "when": "21 January 2017",
+        "where": "Washington, D.C. / worldwide",
+        "body": "The day after a presidential inauguration, hundreds of thousands gathered in Washington and millions more in cities across the world. It was the largest single-day protest in American history at the time, and pink hats became its unmistakable image.",
+        "why": "A protest became an immediate answer to an election",
+        "after": "A durable movement, and a new vocabulary of opposition",
+        "source": "https://en.wikipedia.org/wiki/2017_Women%27s_March"
+      },
+      {
+        "id": "F-2017-05",
+        "domain": "LIFE",
+        "title": "The fidget spinner",
+        "when": "2017",
+        "where": "Internet / schools",
+        "body": "A small bearing-mounted toy with three lobes became a classroom distraction and a playground currency. Schools banned it, manufacturers struggled to keep up, and an object designed for focus turned into the year's most recognizable piece of plastic.",
+        "why": "A toy for concentration became a symbol of distraction",
+        "after": "School bans, viral unboxings, and a very short boom",
+        "source": "https://en.wikipedia.org/wiki/Fidget_spinner"
+      },
+      {
+        "id": "F-2017-06",
+        "domain": "IDEA",
+        "title": "#MeToo",
+        "when": "15 October 2017",
+        "where": "Internet",
+        "body": "Alyssa Milano urged women to post the words me too if they had been harassed, borrowing a phrase Tarana Burke had used a decade earlier. The hashtag drew hundreds of thousands of replies in a day and made private experience a public record at scale.",
+        "why": "A shared phrase turned isolation into evidence",
+        "after": "A worldwide reckoning, and a new test for public figures",
+        "source": "https://en.wikipedia.org/wiki/MeToo_movement"
+      }
+    ]
+  }
+]

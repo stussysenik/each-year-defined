@@ -1,0 +1,446 @@
+[
+  {
+    "year": 2018,
+    "seal": "NEW RULES",
+    "title": "The year the old rules began to bend",
+    "note": "A World Cup in Russia ended with France lifting the trophy, while a rocket carried a car toward Mars. A privacy law rewrote the rules of the internet, a superhero film broke a color barrier, and a scientist announced the first gene-edited babies. In America, a single music video forced a national argument about race and guns.",
+    "finds": [
+      {
+        "id": "F-2018-01",
+        "domain": "EVENT",
+        "title": "The World Cup in Russia",
+        "when": "14 June – 15 July 2018",
+        "where": "Russia",
+        "body": "France beat Croatia 4–2 in the final at Luzhniki Stadium in Moscow, lifting the trophy for the second time. Croatia reached its first final, and the tournament delivered 169 goals, the most ever, with VAR used at a World Cup for the first time.",
+        "why": "Football's biggest stage, and its most goals",
+        "after": "VAR in every tournament, and a second star for France",
+        "source": "https://en.wikipedia.org/wiki/2018_FIFA_World_Cup"
+      },
+      {
+        "id": "F-2018-02",
+        "domain": "MACHINE",
+        "title": "Falcon Heavy's first flight",
+        "when": "6 February 2018",
+        "where": "Cape Canaveral, Florida",
+        "body": "SpaceX's new heavy rocket thundered off the pad carrying a red Tesla Roadster with a dummy driver, aimed toward Mars orbit. Both side boosters landed in tandem, the first simultaneous booster recovery, while the center core missed its drone ship and plunged into the sea.",
+        "why": "A car in space, and rockets that fly back",
+        "after": "Reusable heavy lift, and a car still drifting in orbit",
+        "source": "https://en.wikipedia.org/wiki/Falcon_Heavy"
+      },
+      {
+        "id": "F-2018-03",
+        "domain": "IDEA",
+        "title": "The internet got a new rulebook",
+        "when": "25 May 2018",
+        "where": "European Union",
+        "body": "The General Data Protection Regulation took effect, giving people rights over their personal data and forcing companies to ask consent before tracking them. Cookie banners appeared across the web almost overnight, and regulators gained power to fine firms up to four percent of global revenue.",
+        "why": "Privacy became a legal default, not an option",
+        "after": "Consent banners everywhere, and billion-euro fines for the careless",
+        "source": "https://en.wikipedia.org/wiki/General_Data_Protection_Regulation"
+      },
+      {
+        "id": "F-2018-04",
+        "domain": "SCREEN",
+        "title": "Black Panther",
+        "when": "16 February 2018",
+        "where": "United States",
+        "body": "Ryan Coogler's film put a Black superhero at the center of a billion-dollar blockbuster, with Chadwick Boseman as the king of Wakanda. A mostly Black cast and an Afrofuturist vision made it a cultural event, and it won an Oscar for costume design.",
+        "why": "A Black hero headlined the biggest kind of film",
+        "after": "Wakanda as a touchstone, and a lead lost too soon",
+        "source": "https://en.wikipedia.org/wiki/Black_Panther_(film)"
+      },
+      {
+        "id": "F-2018-05",
+        "domain": "SOUND",
+        "title": "'This Is America'",
+        "when": "6 May 2018",
+        "where": "United States",
+        "body": "Childish Gambino released a single-take video dense with gun violence, dancing, and minstrel imagery that drew the country into an argument about race. The track hit number one on the Hot 100 and won four Grammys, including Record and Song of the Year.",
+        "why": "A pop video that demanded a national conversation",
+        "after": "Four Grammys, and a debate that outlasted the song",
+        "source": "https://en.wikipedia.org/wiki/This_Is_America"
+      },
+      {
+        "id": "F-2018-06",
+        "domain": "LIFE",
+        "title": "The first gene-edited babies",
+        "when": "25 November 2018",
+        "where": "Shenzhen, China",
+        "body": "He Jiankui announced that twin girls had been born with their genomes edited to resist HIV, the first reported use of CRISPR on human embryos. The claim shocked scientists worldwide, and a court later sentenced him to three years in prison for illegal medical practice.",
+        "why": "Human inheritance edited in a lab, live",
+        "after": "A global ban push, and a scientist behind bars",
+        "source": "https://en.wikipedia.org/wiki/He_Jiankui"
+      }
+    ]
+  },
+  {
+    "year": 2019,
+    "seal": "FIRST LIGHT",
+    "title": "The year we saw the unseen",
+    "note": "A fire took the spire of Notre-Dame, and a telescope took the first picture of a black hole. A new climate movement filled the streets, a Korean film swept the Oscars, and a quantum chip claimed a milestone that IBM disputed. One country song spent half the year at number one.",
+    "finds": [
+      {
+        "id": "F-2019-01",
+        "domain": "EVENT",
+        "title": "Notre-Dame in flames",
+        "when": "15 April 2019",
+        "where": "Paris, France",
+        "body": "A fire swept through the cathedral, collapsing its spire and wooden roof while firefighters saved the structure. The blaze, likely caused by an electrical fault, shocked France and prompted a pledge to rebuild, a task finished when the doors reopened in December 2024.",
+        "why": "A national landmark burned, then rose again",
+        "after": "A restored cathedral, reopened five years later",
+        "source": "https://en.wikipedia.org/wiki/Notre-Dame_fire"
+      },
+      {
+        "id": "F-2019-02",
+        "domain": "MACHINE",
+        "title": "Google's quantum chip",
+        "when": "23 October 2019",
+        "where": "Santa Barbara, California",
+        "body": "Google's Sycamore processor, with 53 qubits, performed a calculation in 200 seconds that it said would take a classical supercomputer 10,000 years, claiming quantum supremacy. IBM disputed the comparison, arguing its own machine could do the task in about two and a half days.",
+        "why": "A milestone in the race to build quantum computers",
+        "after": "A contested claim, and a race that keeps accelerating",
+        "source": "https://en.wikipedia.org/wiki/Sycamore_(processor)"
+      },
+      {
+        "id": "F-2019-03",
+        "domain": "LIFE",
+        "title": "The first picture of a black hole",
+        "when": "10 April 2019",
+        "where": "Event Horizon Telescope / M87",
+        "body": "The Event Horizon Telescope released an image of the shadow of a black hole at the heart of galaxy M87, built from radio observatories across the globe working as one Earth-sized telescope. The orange ring confirmed a prediction of Einstein's general relativity.",
+        "why": "Einstein's shadow, photographed for the first time",
+        "after": "A new way to see the darkest objects in space",
+        "source": "https://en.wikipedia.org/wiki/Event_Horizon_Telescope"
+      },
+      {
+        "id": "F-2019-04",
+        "domain": "SOUND",
+        "title": "'Old Town Road'",
+        "when": "2019 (released December 2018)",
+        "where": "United States",
+        "body": "Lil Nas X's country-rap hybrid spent a record 19 weeks atop the Hot 100, boosted by a Billy Ray Cyrus remix. It went diamond and won two Grammys, while its run sparked debate over whether a Black artist belonged on the country charts.",
+        "why": "A genre-bending smash that broke the chart record",
+        "after": "Diamond status, and a wider gate in country music",
+        "source": "https://en.wikipedia.org/wiki/Old_Town_Road"
+      },
+      {
+        "id": "F-2019-05",
+        "domain": "SCREEN",
+        "title": "Parasite",
+        "when": "21 May 2019 (Cannes)",
+        "where": "South Korea",
+        "body": "Bong Joon Ho's film about a poor family infiltrating a wealthy home became the first Korean movie to win the Palme d'Or. Made for about $11 million, it earned over $258 million and swept four Oscars, including Best Picture and Best Director.",
+        "why": "A foreign-language film won the top prize",
+        "after": "Best Picture, and subtitles going mainstream",
+        "source": "https://en.wikipedia.org/wiki/Parasite_(2019_film)"
+      },
+      {
+        "id": "F-2019-06",
+        "domain": "IDEA",
+        "title": "The global climate strikes",
+        "when": "20–27 September 2019",
+        "where": "Worldwide",
+        "body": "Millions of students and activists walked out in thousands of cities across more than 150 countries, demanding action on climate change. Inspired by Greta Thunberg, the September week drew an estimated six to seven million people and became one of the largest environmental protests ever.",
+        "why": "A generation took the street over a warming planet",
+        "after": "Climate in the mainstream, and pressure on governments",
+        "source": "https://en.wikipedia.org/wiki/September_2019_climate_strikes"
+      }
+    ]
+  },
+  {
+    "year": 2020,
+    "seal": "THE PAUSE",
+    "title": "The year the world stopped",
+    "note": "A virus closed borders, emptied streets, and sent billions indoors. A vaccine was built in record time, and two astronauts launched from American soil for the first time in nine years. A streaming queen captured a global audience, a chip ended an era at Apple, and a death on a Minneapolis street ignited a summer of protest.",
+    "finds": [
+      {
+        "id": "F-2020-01",
+        "domain": "EVENT",
+        "title": "The pandemic declaration",
+        "when": "11 March 2020",
+        "where": "Worldwide / WHO",
+        "body": "The World Health Organization declared COVID-19 a pandemic as the novel coronavirus swept across continents, filling hospitals and forcing lockdowns. By year's end the virus had killed more than 1.8 million people and upended daily life, travel, and economies on every continent.",
+        "why": "A virus redrew the map of ordinary life",
+        "after": "Lockdowns, masks, and a world remade by distance",
+        "source": "https://en.wikipedia.org/wiki/COVID-19_pandemic"
+      },
+      {
+        "id": "F-2020-02",
+        "domain": "MACHINE",
+        "title": "Crew Dragon Demo-2",
+        "when": "30 May 2020",
+        "where": "Kennedy Space Center, Florida",
+        "body": "Bob Behnken and Doug Hurley launched atop a Falcon 9 from Pad 39A, becoming the first crew to reach orbit from American soil since the shuttle's final flight in 2011. Their capsule docked with the space station, and they splashed down safely in August.",
+        "why": "America launched its own astronauts again",
+        "after": "Regular crew flights, and the shuttle era fully closed",
+        "source": "https://en.wikipedia.org/wiki/Crew_Dragon_Demo-2"
+      },
+      {
+        "id": "F-2020-03",
+        "domain": "MACHINE",
+        "title": "Apple's M1 chip",
+        "when": "10 November 2020",
+        "where": "Cupertino, California",
+        "body": "Apple unveiled its first Mac processor built in-house, a five-nanometer chip holding 16 billion transistors. The M1 delivered striking speed and battery life, beginning a two-year shift away from Intel and putting the design of the Mac's brain back in Apple's own hands.",
+        "why": "Apple took control of the Mac's engine",
+        "after": "A silent end to Intel, and a new chip era",
+        "source": "https://en.wikipedia.org/wiki/Apple_M1"
+      },
+      {
+        "id": "F-2020-04",
+        "domain": "SCREEN",
+        "title": "The Queen's Gambit",
+        "when": "23 October 2020",
+        "where": "United States / Netflix",
+        "body": "This seven-part Netflix series followed an orphaned chess prodigy, played by Anya Taylor-Joy, through tournaments and addiction. Released as lockdowns began, it became a global phenomenon and won eleven Emmys, including Outstanding Limited Series, the first streaming show to take that prize.",
+        "why": "Chess and a locked-down world found each other",
+        "after": "Emmy history, and a boom in the game",
+        "source": "https://en.wikipedia.org/wiki/The_Queen%27s_Gambit_(miniseries)"
+      },
+      {
+        "id": "F-2020-05",
+        "domain": "LIFE",
+        "title": "The mRNA vaccine",
+        "when": "December 2020",
+        "where": "United States / Germany",
+        "body": "Pfizer and BioNTech's vaccine, BNT162b2, showed about 95 percent effectiveness against COVID-19 in trials and won emergency authorization in several countries. Built on messenger RNA, a new platform, it was delivered in record time and began the first mass vaccination campaigns.",
+        "why": "A new vaccine platform, delivered in a year",
+        "after": "Shots in arms worldwide, and mRNA's wider promise",
+        "source": "https://en.wikipedia.org/wiki/Pfizer%E2%80%93BioNTech_COVID-19_vaccine"
+      },
+      {
+        "id": "F-2020-06",
+        "domain": "EVENT",
+        "title": "The death of George Floyd",
+        "when": "25 May 2020",
+        "where": "Minneapolis, Minnesota",
+        "body": "George Floyd died after a police officer knelt on his neck for roughly nine minutes, a death captured on video that sparked outrage. The protests that followed spread across the United States and the world, becoming the largest civil rights demonstrations in American history.",
+        "why": "A video ignited a reckoning over police violence",
+        "after": "A summer of protest, and a push for reform",
+        "source": "https://en.wikipedia.org/wiki/George_Floyd"
+      }
+    ]
+  },
+  {
+    "year": 2021,
+    "seal": "THE BREAK",
+    "title": "The year the cracks showed",
+    "note": "A mob breached the Capitol, and a small helicopter flew on another world. A survival game became a global language, a digital artwork sold for tens of millions, and a social giant renamed itself for a metaverse yet to be built. From a president to a platform, old identities broke apart.",
+    "finds": [
+      {
+        "id": "F-2021-01",
+        "domain": "EVENT",
+        "title": "The Capitol attack",
+        "when": "6 January 2021",
+        "where": "Washington, D.C.",
+        "body": "A mob of the president's supporters breached the Capitol as Congress certified the election, forcing lawmakers to flee and leaving one person dead. More than 140 officers were assaulted and damage topped $30 million, the first such interruption of a peaceful transfer since 1814.",
+        "why": "The seat of democracy breached from within",
+        "after": "A second impeachment, and a country on edge",
+        "source": "https://en.wikipedia.org/wiki/January_6_United_States_Capitol_attack"
+      },
+      {
+        "id": "F-2021-02",
+        "domain": "MACHINE",
+        "title": "Ingenuity takes flight on Mars",
+        "when": "19 April 2021",
+        "where": "Jezero Crater, Mars",
+        "body": "A 1.8-kilogram helicopter hitchhiking on the Perseverance rover lifted off for 39 seconds, the first powered, controlled flight on another planet. Its twin counter-rotating blades spun at up to 2,900 rpm in air less dense than Earth's at three times the height of Everest.",
+        "why": "Humanity flew a machine on another world",
+        "after": "Seventy-two flights, and a path for flying on Mars",
+        "source": "https://en.wikipedia.org/wiki/Ingenuity_(helicopter)"
+      },
+      {
+        "id": "F-2021-03",
+        "domain": "SCREEN",
+        "title": "Squid Game",
+        "when": "17 September 2021",
+        "where": "South Korea / Netflix",
+        "body": "Hwang Dong-hyuk's series trapped 456 debt-ridden players in children's games with a 45.6 billion won prize and lethal stakes. It became Netflix's most-watched show, topped charts in dozens of countries, and won six Emmys, turning Korean drama into a worldwide habit.",
+        "why": "A Korean thriller became a global conversation",
+        "after": "A streaming record, and a wave of Korean hits",
+        "source": "https://en.wikipedia.org/wiki/Squid_Game"
+      },
+      {
+        "id": "F-2021-04",
+        "domain": "SOUND",
+        "title": "'Montero (Call Me by Your Name)'",
+        "when": "26 March 2021",
+        "where": "United States",
+        "body": "Lil Nas X released a boldly queer anthem with a provocative video. The song reached number one on the Hot 100 and went sextuple platinum, becoming a defining statement of openly gay life in mainstream pop and drawing both praise and backlash.",
+        "why": "Queer desire sung unapologetically at the top of the charts",
+        "after": "Platinum hits and a brighter lane for queer pop",
+        "source": "https://en.wikipedia.org/wiki/Montero_(Call_Me_by_Your_Name)"
+      },
+      {
+        "id": "F-2021-05",
+        "domain": "IDEA",
+        "title": "Beeple's $69 million NFT",
+        "when": "11 March 2021",
+        "where": "Christie's, New York",
+        "body": "Christie's sold a digital collage by Beeple, Everydays: The First 5000 Days, as a non-fungible token for $69.3 million. It was the first purely digital artwork to headline a major auction, and it hurled NFTs into the mainstream conversation about what owning art means.",
+        "why": "A jpeg sold for the price of a masterpiece",
+        "after": "An NFT boom, and a debate over digital ownership",
+        "source": "https://en.wikipedia.org/wiki/Everydays:_The_First_5000_Days"
+      },
+      {
+        "id": "F-2021-06",
+        "domain": "IDEA",
+        "title": "Facebook becomes Meta",
+        "when": "28 October 2021",
+        "where": "Menlo Park, California",
+        "body": "Facebook Inc. renamed itself Meta Platforms, signaling a pivot toward the metaverse, a shared virtual world the company hoped to build. The rebrand placed the social network under a holding company alongside Instagram and WhatsApp, and drew both ridicule and strategic interest.",
+        "why": "A social giant bet its name on a virtual future",
+        "after": "A metaverse race, and a name that divided the internet",
+        "source": "https://en.wikipedia.org/wiki/Meta_Platforms"
+      }
+    ]
+  },
+  {
+    "year": 2022,
+    "seal": "NEW EYES",
+    "title": "The year the telescope opened",
+    "note": "A telescope showed the earliest galaxies, and war returned to European soil with a force unseen since 1945. A queen died after seventy years, an AI chatbot woke the world up, a film about everything at once swept the Oscars, and one British pop song ruled the airwaves worldwide.",
+    "finds": [
+      {
+        "id": "F-2022-01",
+        "domain": "EVENT",
+        "title": "The invasion of Ukraine",
+        "when": "24 February 2022",
+        "where": "Ukraine",
+        "body": "Russia launched a full-scale invasion of Ukraine, the largest and deadliest war on European soil since the Second World War. Cities were besieged, roughly eight million people fled the country, and another six million were displaced inside it, redrawing the continent's security order.",
+        "why": "A great power war returned to Europe",
+        "after": "A continent rearmed, and a long war without end",
+        "source": "https://en.wikipedia.org/wiki/Russo-Ukrainian_war_(2022%E2%80%93present)"
+      },
+      {
+        "id": "F-2022-02",
+        "domain": "MACHINE",
+        "title": "Webb's first images",
+        "when": "11 July 2022",
+        "where": "L2 / NASA",
+        "body": "The James Webb Space Telescope released its first full-color images, revealing distant galaxies and stellar nurseries in unprecedented detail. Launched in 2021 and settled at L2, the 6.5-meter mirror's eighteen gold segments opened a new infrared window onto the early universe.",
+        "why": "Humanity's deepest look back in time",
+        "after": "A new era of astronomy, and galaxies rewritten",
+        "source": "https://en.wikipedia.org/wiki/James_Webb_Space_Telescope"
+      },
+      {
+        "id": "F-2022-03",
+        "domain": "SCREEN",
+        "title": "Everything Everywhere All at Once",
+        "when": "11 March 2022 (SXSW)",
+        "where": "United States / A24",
+        "body": "The Daniels' film followed a laundromat owner, played by Michelle Yeoh, tumbling through parallel universes. Made for $14 to $25 million, it earned over $143 million and won seven Oscars, including Best Picture, Actress, and Supporting Actor for Ke Huy Quan.",
+        "why": "A strange small film swept the biggest awards",
+        "after": "Seven Oscars, and a career revived for its stars",
+        "source": "https://en.wikipedia.org/wiki/Everything_Everywhere_All_at_Once"
+      },
+      {
+        "id": "F-2022-04",
+        "domain": "IDEA",
+        "title": "ChatGPT",
+        "when": "30 November 2022",
+        "where": "San Francisco / OpenAI",
+        "body": "OpenAI released a chatbot that answered questions in fluent, conversational prose, and it spread faster than anyone expected. It reached a million users in five days and a hundred million in two months, kicking off a global race over who controls artificial intelligence.",
+        "why": "Conversational AI entered ordinary life overnight",
+        "after": "An AI arms race, and every job reexamined",
+        "source": "https://en.wikipedia.org/wiki/ChatGPT"
+      },
+      {
+        "id": "F-2022-05",
+        "domain": "SOUND",
+        "title": "'As It Was'",
+        "when": "1 April 2022",
+        "where": "United Kingdom",
+        "body": "Harry Styles released the synth-driven lead single from Harry's House. It spent ten weeks at number one in Britain and a record fifteen non-consecutive weeks atop the Billboard Hot 100 for a British act, and was 2022's best-selling single worldwide, topping charts in 45 countries.",
+        "why": "A British pop anthem conquered the global charts",
+        "after": "A record US run, and the year's biggest seller",
+        "source": "https://en.wikipedia.org/wiki/As_It_Was"
+      },
+      {
+        "id": "F-2022-06",
+        "domain": "EVENT",
+        "title": "The death of Elizabeth II",
+        "when": "8 September 2022",
+        "where": "Balmoral, Scotland",
+        "body": "Queen Elizabeth II died at Balmoral at 96, after the longest reign of any British monarch at seventy years and 214 days. Her son became Charles III. A state funeral at Westminster Abbey, the first since Churchill's in 1965, drew hundreds of thousands of mourners.",
+        "why": "An era ended with the longest-reigning monarch",
+        "after": "A new king, and a nation in mourning",
+        "source": "https://en.wikipedia.org/wiki/Death_and_state_funeral_of_Elizabeth_II"
+      }
+    ]
+  },
+  {
+    "year": 2023,
+    "seal": "THE QUAKE",
+    "title": "The year the ground moved",
+    "note": "A quake flattened cities in Turkey and Syria, and a rocket finally flew, briefly the most powerful ever built. A new GPT model raised the stakes of artificial intelligence, two blockbusters shared a summer, a pop tour crossed a billion dollars, and an attack on Israel opened a devastating war.",
+    "finds": [
+      {
+        "id": "F-2023-01",
+        "domain": "EVENT",
+        "title": "The Turkey–Syria earthquakes",
+        "when": "6 February 2023",
+        "where": "Turkey / Syria",
+        "body": "A magnitude 7.8 quake near Gaziantep, followed by a 7.7 near Ekinözü, leveled buildings across the region and killed more than 59,000 people. It was Turkey's deadliest earthquake since 526, left about 1.5 million homeless, and caused damage estimated near $158 billion.",
+        "why": "Two great quakes struck in the same morning",
+        "after": "A slow rebuild, and questions about construction",
+        "source": "https://en.wikipedia.org/wiki/2023_Turkey%E2%80%93Syria_earthquakes"
+      },
+      {
+        "id": "F-2023-02",
+        "domain": "MACHINE",
+        "title": "Starship's first flight",
+        "when": "20 April 2023",
+        "where": "Boca Chica, Texas",
+        "body": "SpaceX launched its first integrated Starship and Super Heavy rocket, standing 121 meters tall with 33 Raptors, briefly the most powerful rocket ever flown. It lifted off, lost thrust-vector control, and was destroyed by its safety system four minutes in, scattering debris over the Gulf.",
+        "why": "The biggest rocket ever built left the ground",
+        "after": "A rapid test program toward a Mars ship",
+        "source": "https://en.wikipedia.org/wiki/Starship_flight_test_1"
+      },
+      {
+        "id": "F-2023-03",
+        "domain": "IDEA",
+        "title": "GPT-4",
+        "when": "14 March 2023",
+        "where": "San Francisco / OpenAI",
+        "body": "OpenAI released GPT-4, a more capable model that could also read images and handle long documents. An early version powered Bing Chat in February. Estimates put its training cost above $100 million, and the model raised fresh questions about how far AI would reach.",
+        "why": "Multimodal AI moved from the lab into products",
+        "after": "A race to scale, and new fears about AI's power",
+        "source": "https://en.wikipedia.org/wiki/GPT-4"
+      },
+      {
+        "id": "F-2023-04",
+        "domain": "SCREEN",
+        "title": "Barbenheimer",
+        "when": "21 July 2023",
+        "where": "United States / Worldwide",
+        "body": "Two wildly different films, Greta Gerwig's Barbie and Christopher Nolan's Oppenheimer, opened the same weekend and became a double-feature phenomenon. Together they earned about $2.42 billion worldwide, and Oppenheimer won seven Oscars including Best Picture, while Barbie drew praise and debate.",
+        "why": "Two opposite films turned one weekend into an event",
+        "after": "The biggest box-office weekend, and seven Oscars",
+        "source": "https://en.wikipedia.org/wiki/Barbenheimer"
+      },
+      {
+        "id": "F-2023-05",
+        "domain": "SOUND",
+        "title": "The Eras Tour",
+        "when": "17 March 2023 – 8 December 2024",
+        "where": "Worldwide",
+        "body": "Taylor Swift launched a sprawling tour through her career's eras, playing 149 shows across continents. It drew more than 10 million attendees and grossed about $2.08 billion, the first tour ever to pass a billion, then two billion, in ticket sales, reshaping the live-music industry.",
+        "why": "A concert tour became a global economic force",
+        "after": "A record-breaking gross, and cities courting the tour",
+        "source": "https://en.wikipedia.org/wiki/The_Eras_Tour"
+      },
+      {
+        "id": "F-2023-06",
+        "domain": "EVENT",
+        "title": "The October 7 attacks",
+        "when": "7–8 October 2023",
+        "where": "Southern Israel",
+        "body": "Hamas-led fighters from Gaza crossed into southern Israel, killing about 1,195 people, mostly civilians, and taking more than 250 hostages. It was the deadliest day in Israel's history and triggered a devastating war in Gaza that has killed tens of thousands and reshaped the region.",
+        "why": "A surprise attack shattered a long standoff",
+        "after": "A long war in Gaza, and a region remade",
+        "source": "https://en.wikipedia.org/wiki/October_7_attacks"
+      }
+    ]
+  }
+]
