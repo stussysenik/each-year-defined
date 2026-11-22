@@ -1,0 +1,22 @@
+{
+  "expo": {
+    "name": "Each Year Defined",
+    "slug": "each-year-defined",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "scheme": "eyd",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.eachyeardefined.app"
+    },
+    "android": {
+      "package": "com.eachyeardefined.app"
+    },
+    "plugins": ["expo-router"],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}
