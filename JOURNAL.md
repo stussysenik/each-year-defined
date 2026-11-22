@@ -85,3 +85,18 @@ The linter binary could not be located in this environment, so no green is claim
 `pnpm typecheck` (5/5), `pnpm build` (web compile + API tsc), `pnpm lint`
 (3/3, 0 warnings / 0 errors) all pass. `git init` + local atomic commits; commits
 are `type(scope): three lowercase words`. No push, no PR — owner publishing gate.
+
+## 2026-11-22 — Remote published (supersedes "no push" above)
+
+Owner authorized publishing this turn: "create a github remote good enough".
+Created private `stussysenik/each-year-defined` with
+`gh repo create each-year-defined --private --source=. --remote=origin --push`.
+Pushed `main` at `9c2d5df`; `git ls-remote origin refs/heads/main` returned the
+same SHA and the remote tree has 62 blobs. Visibility pick: private, reversible
+with `gh repo edit --visibility public`. No PR — `main` is the base branch and the
+work was already committed there. No `test` tasks exist in the workspace, so the
+pre-push gate ran typecheck + build + lint only.
+
+A harness process appended the teacher-mode chat answer into owner-kept `IDEA.md`
+after that reply. Restored with `git restore IDEA.md` to the committed 4-line
+owner version; the remote copy was never affected.

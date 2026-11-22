@@ -7,6 +7,7 @@
 **Plan:** `tasks/plan.md`. **Journal:** `JOURNAL.md`. **Seed:** `IDEA.md` (owner-kept, read-only).
 **Status:** Complete — research, scaffold, seed, API, web surface, and mobile reader all shipped and verified. `pnpm typecheck`, `pnpm build`, and `pnpm lint` green; 27 years / 162 sourced finds served and rendered.
 **Visual proof:** `screenshots/before-prototype.png` and `screenshots/after-web.png` (1440×1000).
+**Remote:** `https://github.com/stussysenik/each-year-defined` (private, `main` pushed at `9c2d5df`).
 **Acceptance note:** 6 DESIGN.md format-linter warnings accepted with reasons in `JOURNAL.md`; no linter binary present to verify a green.
 
 ### Horizons
