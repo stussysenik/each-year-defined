@@ -1,0 +1,25 @@
+{
+  "name": "@eyd/api",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "tsx watch src/index.ts",
+    "start": "tsx src/index.ts",
+    "build": "tsc --noEmit",
+    "typecheck": "tsc --noEmit",
+    "lint": "oxlint src"
+  },
+  "dependencies": {
+    "@eyd/data": "workspace:*",
+    "@eyd/db": "workspace:*",
+    "@hono/node-server": "^2.1.11",
+    "drizzle-orm": "^0.45.4",
+    "hono": "^4.13.19"
+  },
+  "devDependencies": {
+    "oxlint": "^1.94.0",
+    "tsx": "^4.20.6",
+    "typescript": "~5.9.3"
+  }
+}
